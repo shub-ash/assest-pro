@@ -1,0 +1,30 @@
+// {
+//   "compilerOptions": {
+//     "jsx": "react-jsx",
+//     "declaration": true,
+//     "module": "ESNext",
+//     "target": "ESNext",
+//     "moduleResolution": "Node",
+//     "outDir": "dist",
+//     "baseUrl": ".",
+//     "paths": {
+//       "@asset_pro/ui/*": ["src/*"]
+//     }
+//   },
+//   "include": ["src"]
+// }
+
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "jsx": "react-jsx",
+    "declaration": true,
+    "outDir": "dist",
+    "esModuleInterop": true,
+    "moduleResolution": "Node",
+    "skipLibCheck": true,
+    "strict": true
+  },
+  "include": ["src"]
+}
